@@ -1,0 +1,5 @@
+services:
+  prng-two-parts:
+    build: .
+    ports:
+      - "1338:1338"

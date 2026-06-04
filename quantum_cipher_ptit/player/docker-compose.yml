@@ -1,0 +1,8 @@
+services:
+  quantumcipher:
+    build: .
+    ports:
+      - "9100:1234"
+    environment:
+      - FLAG=blockChainPTIT{fake_flag_for_testing}
+    restart: unless-stopped

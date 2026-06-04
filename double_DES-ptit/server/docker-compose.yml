@@ -1,0 +1,7 @@
+services:
+  double-dream:
+    build: .
+    container_name: double-dream
+    ports:
+      - "8573:8573"
+    restart: unless-stopped

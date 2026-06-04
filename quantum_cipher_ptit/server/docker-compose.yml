@@ -1,0 +1,8 @@
+services:
+  quantumcipher:
+    build: .
+    ports:
+      - "9100:1234"
+    environment:
+      - FLAG=blockChainPTIT{1NV4R14N7_5U85P4C35_4ND_UN174R17Y}
+    restart: unless-stopped

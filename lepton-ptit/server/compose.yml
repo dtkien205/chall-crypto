@@ -1,0 +1,10 @@
+services:
+  lepton:
+    build: .
+    ports:
+      - 7005:1337
+    deploy:
+      resources:
+        limits:
+          cpus: '3.0'
+          memory: 1000M

@@ -1,0 +1,10 @@
+services:
+  faulty-signature:
+    build: .
+    ports:
+      - 7008:1337
+    deploy:
+      resources:
+        limits:
+          cpus: '2.0'
+          memory: 1000M

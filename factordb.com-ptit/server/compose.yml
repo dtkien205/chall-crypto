@@ -1,0 +1,10 @@
+services:
+  factordb-com:
+    build: .
+    ports:
+      - "7006:1337"
+    deploy:
+      resources:
+        limits:
+          cpus: '2'
+          memory: 512M
